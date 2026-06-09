@@ -1,0 +1,45 @@
+{
+  "data_source": "cached_csv:AAPL (Kaggle S&P500 daily)",
+  "ticker": "AAPL",
+  "n_total": 1209,
+  "n_train": 968,
+  "n_test": 241,
+  "test_period": [
+    "2017-02-23",
+    "2018-02-06"
+  ],
+  "best_params": {
+    "n_estimators": 200,
+    "max_depth": 3,
+    "learning_rate": 0.03,
+    "subsample": 0.8
+  },
+  "cv_rmse": 0.015677246121700714,
+  "model": {
+    "rmse": 0.012318412936017334,
+    "mae": 0.008507409547749027
+  },
+  "baselines": {
+    "predict_zero": {
+      "rmse": 0.01215928787513687,
+      "mae": 0.00843081028434271
+    },
+    "predict_train_mean": {
+      "rmse": 0.012141562325813213,
+      "mae": 0.008461328799575923
+    },
+    "persistence": {
+      "rmse": 0.017270943921342572,
+      "mae": 0.012367460523294965
+    }
+  },
+  "directional_accuracy": 0.5041666666666667,
+  "always_long_directional_rate": 0.5186721991701245,
+  "backtest": {
+    "strategy_total_return": 0.19243398317343208,
+    "buy_hold_total_return": 0.16853438804658327,
+    "strategy_sharpe": 1.184350831656699,
+    "buy_hold_sharpe": 0.9415156686015395,
+    "n_trades": 111
+  }
+}
